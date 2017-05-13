@@ -1,4 +1,4 @@
-## Physical
+### Physical
 * Frame is stable
 * Motors and ESC properly attached
 * Receiver properly connected to brain
