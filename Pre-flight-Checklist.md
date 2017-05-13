@@ -4,6 +4,6 @@
 * Receiver properly connected to brain
 * Battery properly mounted
 * GPS and Camera are properly mounted
-* Propellers are attached
+* Propellers are properly attached
 
 ## 
