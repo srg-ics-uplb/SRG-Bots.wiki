@@ -1,6 +1,6 @@
 ### Physical
 * Frame is stable
-* Motors and ESC properly attached
+* Motors and ESC are properly attached
 * Receiver properly connected to brain
 * Battery properly mounted and fully charged
 * GPS and camera are properly mounted
