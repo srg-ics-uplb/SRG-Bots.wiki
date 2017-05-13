@@ -14,15 +14,18 @@
 * All inputs from the controller knobs and switches are received and processed by erle-brain
 * APM can connect to erle-brain, directly or via mavproxy
 
+### Failsafes
+* Battery failsafe is set
+* Radio failsafe is set
+
+
+
 # In-flight
 
 
 # Post-flight
 
 
-### Failsafes
-* Battery failsafe is set
-* Radio failsafe is set
 
 
 
