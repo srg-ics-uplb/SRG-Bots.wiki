@@ -8,3 +8,6 @@
 * Safety rope (if needed) is properly attached 
 * Make sure that there are no loose wiring
 
+### Connections
+* Radio controller can connect to receiver
+
