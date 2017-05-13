@@ -3,7 +3,7 @@
 * Motors and ESC properly attached
 * Receiver properly connected to brain
 * Battery properly mounted
-* GPS and Camera
+* GPS and Camera are properly mounted
 * Propellers are attached
 
 ## 
