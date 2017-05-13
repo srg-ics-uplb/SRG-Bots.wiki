@@ -26,6 +26,9 @@
 
 
 # Post-flight
+* Use srgbot-poweroff.sh to shut down erle-brain
+*
+
 
 
 
