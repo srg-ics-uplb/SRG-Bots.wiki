@@ -1,5 +1,7 @@
 # Pre-flight
 
+## Checklist
+
 ### Physical
 * Frame is stable
 * Motors and ESC are properly attached
