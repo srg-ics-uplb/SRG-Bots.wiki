@@ -1,7 +1,7 @@
 ### Physical
 * Frame is stable
 * Motors and ESC are properly attached
-* Receiver properly connected to brain
+* Receiver properly connected to erle-brain
 * Battery properly mounted and fully charged
 * GPS and camera are properly mounted
 * Propellers are properly attached
@@ -9,5 +9,5 @@
 * Make sure that there are no loose wiring
 
 ### Connections
-* All inputs from the knobs and switches are received by brain
+* All inputs from the controller knobs and switches are received by erole-brain
 
