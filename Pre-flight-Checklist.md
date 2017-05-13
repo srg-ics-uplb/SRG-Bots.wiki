@@ -6,4 +6,3 @@
 * GPS and Camera are properly mounted
 * Propellers are properly attached
 
-## 
