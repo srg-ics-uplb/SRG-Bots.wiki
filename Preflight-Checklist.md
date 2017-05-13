@@ -9,5 +9,6 @@
 * There are no loose wiring
 
 ### Connections
-* All inputs from the controller knobs and switches are received by erole-brain
+* All inputs from the controller knobs and switches are received by erle-brain
+* APM Planner can connect
 
