@@ -2,8 +2,9 @@
 * Frame is stable
 * Motors and ESC properly attached
 * Receiver properly connected to brain
-* Battery properly mounted
+* Battery properly mounted and fully charged
 * GPS and Camera are properly mounted
 * Propellers are properly attached
 * Safety rope (if needed) is properly attached 
+* Make sure that there is no loose wiring
 
