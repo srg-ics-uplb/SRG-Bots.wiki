@@ -13,7 +13,7 @@
 * APM can connect to erle-brain, directly or via mavproxy
 
 
-### Safety
+### Failsafes
 * Battery failsafe is set
 * Radio failsafe is set
 
