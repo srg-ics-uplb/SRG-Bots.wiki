@@ -1,3 +1,5 @@
+# Pre-flight
+
 ### Physical
 * Frame is stable
 * Motors and ESC are properly attached
@@ -11,6 +13,11 @@
 ### Connections
 * All inputs from the controller knobs and switches are received and processed by erle-brain
 * APM can connect to erle-brain, directly or via mavproxy
+
+# In-flight
+
+
+# Post-flight
 
 
 ### Failsafes
