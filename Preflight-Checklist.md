@@ -10,5 +10,12 @@
 
 ### Connections
 * All inputs from the controller knobs and switches are received and processed by erle-brain
-* APM Planner 2 can connect to erle-brain
+* APM can connect to erle-brain, directly or via mavproxy
+
+
+### Safety
+* Battery failsafe is set
+* Radio failsafe is set
+
+
 
