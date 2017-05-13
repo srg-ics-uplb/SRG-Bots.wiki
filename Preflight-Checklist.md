@@ -6,7 +6,7 @@
 * GPS and camera are properly mounted and stable
 * Propellers are properly attached
 * Safety rope (if needed) is properly attached 
-* Make sure that there are no loose wiring
+* There are no loose wiring
 
 ### Connections
 * All inputs from the controller knobs and switches are received by erole-brain
