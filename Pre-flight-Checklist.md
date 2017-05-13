@@ -5,4 +5,5 @@
 * Battery properly mounted
 * GPS and Camera are properly mounted
 * Propellers are properly attached
+* Safety rope (if needed) is properly attached 
 
