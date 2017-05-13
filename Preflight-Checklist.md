@@ -9,5 +9,5 @@
 * Make sure that there are no loose wiring
 
 ### Connections
-* Radio controller can connect to receiver
+* All inputs from the knobs and switches are received by brain
 
