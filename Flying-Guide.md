@@ -27,6 +27,7 @@
 * Don't panic
 * Maintain proper orientation relative to the drone
 * There are no people near the area
+* Set mode to LAND when out of control
 
 # Post-flight
 * Use `srgbot-poweroff.sh` to shut down erle-brain before cutting down power
