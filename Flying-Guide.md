@@ -15,11 +15,12 @@
 ### Connections
 * All inputs from the controller knobs and switches are received and processed by erle-brain
 * APM can connect to erle-brain, directly or via mavproxy
+* All parameters from erle-brain have been downloaded to APM (Initial Setup) tab
 
 ### Failsafes
 * Battery failsafe is set
 * Radio failsafe is set
-
+* RTL altitude set to 5 meters
 
 
 # In-flight
