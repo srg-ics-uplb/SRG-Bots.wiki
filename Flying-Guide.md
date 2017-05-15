@@ -27,8 +27,8 @@
 
 
 # Post-flight
-* Use srgbot-poweroff.sh to shut down erle-brain
-*
+* Use srgbot-poweroff.sh to shut down erle-brain before cutting down power
+* Download logs (using srgbot-log-download)
 
 
 
