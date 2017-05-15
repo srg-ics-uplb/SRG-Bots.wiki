@@ -24,7 +24,8 @@
 
 
 # In-flight
-
+* Don't panic
+* Maintain proper orientation relative to the drone
 
 # Post-flight
 * Use srgbot-poweroff.sh to shut down erle-brain before cutting down power
