@@ -28,8 +28,8 @@
 * Maintain proper orientation relative to the drone
 
 # Post-flight
-* Use srgbot-poweroff.sh to shut down erle-brain before cutting down power
-* Download logs (using srgbot-log-download)
+* Use `srgbot-poweroff.sh` to shut down erle-brain before cutting down power
+* Download logs (using `srgbot-log-download.sh`)
 
 
 
